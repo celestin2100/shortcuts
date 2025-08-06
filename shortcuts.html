@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Essential Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ultimate keyboard shortcut reference for MS Word, MS Excel, PowerPoint, Google Sheets, and more — fully interactive and beautifully organized">
+    <meta name="keywords" content="keyboard shortcuts, MS Word shortcuts, Excel shortcuts, PowerPoint shortcuts, Google Sheets shortcuts, productivity">
+    <meta name="author" content="KeyMaster">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://keymaster*example*com/shortcut*html">
+    <meta property="og:title" content="📚 Ultimate Keyboard Shortcut Bible">
+    <meta property="og:description" content="Deep explanations & demos of every shortcut for Word, Excel, PowerPoint, Google Sheets, etc*">
+    <meta property="og:image" content="https://keymaster*example*com/assets/og*banner*png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://keymaster*example*com/shortcut*html">
+    <meta property="twitter:title" content="📚 Ultimate Keyboard Shortcut Bible">
+    <meta property="twitter:description" content="Deep explanations & demos of every shortcut for Word, Excel, PowerPoint, Google Sheets, etc*">
+    <meta property="twitter:image" content="https://keymaster*example*com/assets/og*banner*png">
+
+    <title>📚 Ultimate Keyboard Shortcut Bible</title>
+
+    <style>
+        /* Modern CSS Reset & Base */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #f5f7fa;
+            color: #1c1e21;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0*1);
+        }
+        header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        header p { font-size: 1.1rem; opacity: 0.9; }
+
+        /* Navigation Tabs */
+        nav {
+            max-width: 1000px;
+            margin: -1.5rem auto 2rem auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0*08);
+            overflow: hidden;
+            display: flex;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 8px;
+            z-index: 10;
+        }
+        nav button {
+            flex: 1 1 auto;
+            background: transparent;
+            border: none;
+            padding: 1rem 0.5rem;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s, color 0.3s;
+            color: #667eea;
+        }
+        nav button.active, nav button:hover {
+            background: #667eea;
+            color: #fff;
+        }
+
+        /* Sections */
+        main {
+            max-width: 1000px;
+            margin: 0 auto 2rem auto;
+            padding: 0 1rem;
+            flex: 1;
+        }
+        section {
+            display: none;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        section.active { display: block; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Cards */
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0*06);
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+        }
+        .card h3 {
+            margin-bottom: 1rem;
+            color: #667eea;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .card h3 img {
+            width: 32px;
+        }
+        kbd {
+            background: #e9ecef;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            padding: 0.2rem 0.4rem;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+            color: #495057;
+        }
+        ul { list-style: none; }
+        li {
+            margin-bottom: 0.75rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            border-bottom: 1px solid #f1f1f1;
+            padding-bottom: 0.5rem;
+        }
+        li:last-child { border-bottom: none; }
+        li span.desc {
+            max-width: 55%;
+            font-size: 0.95rem;
+            color: #333;
+        }
+        li span.combo {
+            white-space: nowrap;
+        }
+        .deep {
+            font-size: 0.85rem;
+            color: #6c757d;
+            margin-top: 0.25rem;
+            display: block;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background: #2d3748;
+            color: #cbd5e0;
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: #63b3ed;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive tweaks */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            nav { top: 0; border-radius: 0; }
+            li { flex-direction: column; }
+            li span.desc { max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📚 Ultimate Keyboard Shortcut Bible</h1>
+    <p>Master every shortcut in MS Word, Excel, PowerPoint, Google Sheets, Windows, macOS & browsers — explained deeply</p>
+</header>
+
+<nav>
+    <button data-target="word" class="tab-btn active">MS Word</button>
+    <button data-target="excel" class="tab-btn">MS Excel</button>
+    <button data-target="ppt" class="tab-btn">PowerPoint</button>
+    <button data-target="gsheet" class="tab-btn">Google Sheets</button>
+    <button data-target="universal" class="tab-btn">Universal</button>
+    <button data-target="more" class="tab-btn">More Apps</button>
+</nav>
+
+<main>
+    <!-- MS WORD -->
+    <section id="word" class="active">
+        <div class="card">
+            <h3><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Microsoft_Office_Word_%282019%E2%80%93present%29.svg/826px-Microsoft_Office_Word_%282019%E2%80%93present%29.svg.png" alt="Word icon"> MS Word Shortcuts</h3>
+            <ul>
+                <li>
+                    <span class="desc">Save document instantly</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>S</kbd></span>
+                    <span class="deep">⚡ Immediately writes current changes to disk; prevents data loss during crashes* Works even when backstage view is open*</span>
+                </li>
+                <li>
+                    <span class="desc">Apply bold formatting</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>B</kbd></span>
+                    <span class="deep">Toggles bold on selected text; if no selection, toggles bold for next characters typed* Preserves underlying character style*</span>
+                </li>
+                <li>
+                    <span class="desc">Insert hyperlink</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>K</kbd></span>
+                    <span class="deep">Opens dialog with focus in address bar; pre-fills selected text as display name* Supports mailto:, ftp://, and internal bookmarks*</span>
+                </li>
+                <li>
+                    <span class="desc">Reveal formatting pane</span>
+                    <span class="combo"><kbd>Shift</kbd> + <kbd>F1</kbd></span>
+                    <span class="deep">Opens Reveal Formatting task pane showing font, paragraph, and section properties of cursor location* Click blue links to jump to relevant dialog*</span>
+                </li>
+                <li>
+                    <span class="desc">Increase font size by 1pt</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>]</kbd></span>
+                    <span class="deep">Scales each selected run independently; respects theme font restrictions* Hold to repeat rapidly*</span>
+                </li>
+                <li>
+                    <span class="desc">Find and replace</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>H</kbd></span>
+                    <span class="deep">Opens Replace tab directly; supports wildcards and regex when “Use wildcards” is enabled*</span>
+                </li>
+                <li>
+                    <span class="desc">Insert comment</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd></span>
+                    <span class="deep">Adds new comment at cursor position; focuses comment box for immediate typing*</span>
+                </li>
+                <li>
+                    <span class="desc">Apply Heading 1 style</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>1</kbd></span>
+                    <span class="deep">Applies built-in Heading 1 style; supports outline navigation & TOC generation*</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- MS EXCEL -->
+    <section id="excel">
+        <div class="card">
+            <h3><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg/2203px-Microsoft_Office_Excel_%282019%E2%80%93present%29.svg.png" alt="Excel icon"> MS Excel Shortcuts</h3>
+            <ul>
+                <li>
+                    <span class="desc">Fill down from cell above</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>D</kbd></span>
+                    <span class="deep">Copies both value & formatting; respects relative/absolute references* If multiple cells selected, fills entire range*</span>
+                </li>
+                <li>
+                    <span class="desc">Auto-sum surrounding data</span>
+                    <span class="combo"><kbd>Alt</kbd> + <kbd>=</kbd></span>
+                    <span class="deep">Intelligently detects contiguous numeric block and inserts SUM function* Places formula one row below or column to right*</span>
+                </li>
+                <li>
+                    <span class="desc">Create table from range</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>T</kbd></span>
+                    <span class="deep">Opens Create Table dialog with ‘My table has headers’ pre-checked* Converts range to Excel Table with filters & structured references*</span>
+                </li>
+                <li>
+                    <span class="desc">Toggle absolute reference</span>
+                    <span class="combo"><kbd>F4</kbd></span>
+                    <span class="deep">Cycles through $A$1 → A$1 → $A1 → A1 while editing formula* Works on multiple selected references*</span>
+                </li>
+                <li>
+                    <span class="desc">Open Format Cells dialog</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>1</kbd></span>
+                    <span class="deep">Remembers last active tab; supports multi-range selection* Faster than right-click → Format Cells*</span>
+                </li>
+                <li>
+                    <span class="desc">Insert current date (static)</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>;</kbd></span>
+                    <span class="deep">Inserts non-volatile date stamp; will not recalculate*</span>
+                </li>
+                <li>
+                    <span class="desc">Select entire column</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Space</kbd></span>
+                    <span class="deep">Selects entire column(s) of active cell(s); works with non-contiguous selections*</span>
+                </li>
+                <li>
+                    <span class="desc">Flash fill</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>E</kbd></span>
+                    <span class="deep">AI pattern recognition; extracts or combines data based on example* Requires Office 2013+*</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- POWERPOINT -->
+    <section id="ppt">
+        <div class="card">
+            <h3><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg/2203px-Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg.png" alt="PowerPoint icon"> PowerPoint Shortcuts</h3>
+            <ul>
+                <li>
+                    <span class="desc">Start slide show from beginning</span>
+                    <span class="combo"><kbd>F5</kbd></span>
+                    <span class="deep">Full-screen presentation mode; hides ribbon & taskbar* Press <kbd>B</kbd> or <kbd>W</kbd> during show to black/white screen*</span>
+                </li>
+                <li>
+                    <span class="desc">Duplicate selected slide</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>D</kbd></span>
+                    <span class="deep">Inserts copy immediately after original; keeps animations & transitions* Works in Slide Sorter view too*</span>
+                </li>
+                <li>
+                    <span class="desc">Align objects to center</span>
+                    <span class="combo"><kbd>Alt</kbd> → <kbd>H</kbd> → <kbd>G</kbd> → <kbd>A</kbd> → <kbd>C</kbd></span>
+                    <span class="deep">Sequential keytip navigation: Alt activates ribbon, H selects Home, G picks Arrange, A opens Align menu, C chooses Center* Memorize for speed*</span>
+                </li>
+                <li>
+                    <span class="desc">Insert new slide</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>M</kbd></span>
+                    <span class="deep">Adds slide with default layout; if multiple slides selected, inserts after last selected* Works in Normal & Slide Sorter views*</span>
+                </li>
+                <li>
+                    <span class="desc">Start show from current slide</span>
+                    <span class="combo"><kbd>Shift</kbd> + <kbd>F5</kbd></span>
+                    <span class="deep">Handy for rehearsing from middle of deck* Respects hidden slides*</span>
+                </li>
+                <li>
+                    <span class="desc">Group selected shapes</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>G</kbd></span>
+                    <span class="deep">Treats multiple objects as single entity; ungroup with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>*</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- GOOGLE SHEETS -->
+    <section id="gsheet">
+        <div class="card">
+            <h3><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/google-sheets-icon.png" alt="Sheets icon"> Google Sheets Shortcuts</h3>
+            <ul>
+                <li>
+                    <span class="desc">Insert current date (static)</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>;</kbd></span>
+                    <span class="deep">Static date stamp; will not auto-update tomorrow* Use <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>;</kbd> for current time*</span>
+                </li>
+                <li>
+                    <span class="desc">Show all formulas</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>~</kbd></span>
+                    <span class="deep">Toggles sheet to display formulas instead of results* Great for auditing; press again to revert*</span>
+                </li>
+                <li>
+                    <span class="desc">Open Explore panel</span>
+                    <span class="combo"><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd></span>
+                    <span class="deep">AI-powered insights, charts, and pivot suggestions* Automatically updates as you change selection*</span>
+                </li>
+                <li>
+                    <span class="desc">Repeat last action</span>
+                    <span class="combo"><kbd>F4</kbd></span>
+                    <span class="deep">Works like Office <kbd>F4</kbd>; duplicates formatting, insert/delete rows, etc* On macOS use <kbd>Cmd</kbd> + <kbd>Y</kbd>*</span>
+                </li>
+                <li>
+                    <span class="desc">Insert comment</span>
+                    <span class="combo"><kbd>Shift</kbd> + <kbd>F2</kbd></span>
+                    <span class="deep">Opens comment box anchored to cell; supports @mentions for notifications*</span>
+                </li>
+                <li>
+                    <span class="desc">Select all cells with data</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>A</kbd> (×2)</span>
+                    <span class="deep">First press selects current region; second press selects entire sheet*</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- UNIVERSAL -->
+    <section id="universal">
+        <div class="card">
+            <h3><img src="https://icons.iconarchive.com/icons/3xhumed/tools-hardware-pack-3/256/Microsoft-Reclusa-Gaming-Keyboard-icon.png" alt="Keyboard icon"> Universal & Browser Shortcuts</h3>
+            <ul>
+                <li>
+                    <span class="desc">Switch between open applications</span>
+                    <span class="combo"><kbd>Alt</kbd> + <kbd>Tab</kbd></span>
+                    <span class="deep">Hold <kbd>Alt</kbd> and tap <kbd>Tab</kbd> to cycle; add <kbd>Shift</kbd> to reverse direction* Release to activate*</span>
+                </li>
+                <li>
+                    <span class="desc">Reopen closed tab</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd></span>
+                    <span class="deep">Works in Chrome, Edge, Firefox; restores tab with full history* Repeat to reopen multiple tabs*</span>
+                </li>
+                <li>
+                    <span class="desc">Lock workstation</span>
+                    <span class="combo"><kbd>Win</kbd> + <kbd>L</kbd></span>
+                    <span class="deep">Instantly locks Windows; requires password to unlock* Does NOT close programs*</span>
+                </li>
+                <li>
+                    <span class="desc">Take screenshot to clipboard</span>
+                    <span class="combo"><kbd>Alt</kbd> + <kbd>PrtScn</kbd></span>
+                    <span class="deep">Captures only active window; paste into email or doc with <kbd>Ctrl</kbd> + <kbd>V</kbd>* On macOS <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>4</kbd> then <kbd>Space</kbd>*</span>
+                </li>
+                <li>
+                    <span class="desc">Open Task Manager</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd></span>
+                    <span class="deep">Directly opens Task Manager without <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Del</kbd> menu*</span>
+                </li>
+                <li>
+                    <span class="desc">Zoom in/out browser</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>+</kbd> / <kbd>-</kbd></span>
+                    <span class="deep">Scales page content; reset with <kbd>Ctrl</kbd> + <kbd>0</kbd>*</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- MORE APPS -->
+    <section id="more">
+        <div class="card">
+            <h3><img src="https://www.svgrepo.com/show/337817/more-app.svg" alt="Apps icon"> More Essential Shortcuts</h3>
+            <ul>
+                <li>
+                    <span class="desc">VS Code Command Palette</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></span>
+                    <span class="deep">Universal launcher for commands, settings, and extensions*</span>
+                </li>
+                <li>
+                    <span class="desc">Notion toggle block</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>7</kbd></span>
+                    <span class="deep">Converts line to toggle list; same shortcut collapses/expands*</span>
+                </li>
+                <li>
+                    <span class="desc">Gmail send</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Enter</kbd></span>
+                    <span class="deep">Sends email only when focus is in compose area; disable in settings if risky*</span>
+                </li>
+                <li>
+                    <span class="desc">Spotify mute</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>↓</kbd></span>
+                    <span class="deep">Instant mute regardless of volume level; unmute with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>↑</kbd>*</span>
+                </li>
+                <li>
+                    <span class="desc">Adobe Photoshop duplicate layer</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>J</kbd></span>
+                    <span class="deep">Creates pixel-perfect copy of selected layer(s) above original*</span>
+                </li>
+                <li>
+                    <span class="desc">File Explorer search</span>
+                    <span class="combo"><kbd>Ctrl</kbd> + <kbd>F</kbd></span>
+                    <span class="deep">Places cursor in search box; searches current folder & sub-folders*</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Made with ❤️ by <a href="https://github*com/keymaster" target="_blank" rel="noopener">KeyMaster</a> •  
+    <a href="mailto:feedback@keymaster*com">feedback@keymaster*com</a></p>
+    <p>Last updated: 5 August 2025 &nbsp;|&nbsp; 
+    <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+</footer>
+
+<script>
+    // Tab navigation
+    const buttons = document.querySelectorAll('.tab-btn');
+    const sections = document.querySelectorAll('section');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const target = btn.dataset.target;
+
+            // Update active button
+            buttons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            // Update active section
+            sections.forEach(sec => {
+                sec.classList.toggle('active', sec.id === target);
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
+```
